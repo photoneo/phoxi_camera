@@ -1,3 +1,12 @@
+# ⚠️ OBSOLETE — This repository is no longer maintained
+
+> This repository is obsolete, archived and kept for reference only. It will not receive further updates or support.
+> Development has moved to the actively maintained Photoneo **ROS 2** driver:
+>
+> 👉 **[photoneo-3d/PhoXi-ROS-API](https://github.com/photoneo-3d/PhoXi-ROS-API)**
+
+---
+
 # phoxi_camera
 
 This package enables interfacing Photoneo PhoXi 3D Scanner/Camera from ROS. 
